@@ -111,6 +111,7 @@ img,
 svg,
 video {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -132,7 +133,9 @@ a:hover {
 }
 a:focus-visible,
 button:focus-visible,
-input:focus-visible {
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
   outline: 2px solid var(--ai);
   outline-offset: 2px;
 }
@@ -417,10 +420,18 @@ th {
   padding-top: 0;
 }
 
+.references {
+  counter-reset: refs; /* one count across every list in the section */
+}
+
+.references h3 {
+  font-size: var(--step-1);
+  margin-top: var(--space-3);
+}
+
 .references ol {
   list-style: none;
   padding-left: 0;
-  counter-reset: refs;
   font-size: 0.92rem;
 }
 
@@ -519,6 +530,121 @@ th {
   text-align: right;
 }
 
+/* ---- 12b. Link list & contact form (references page) ------------------------
+   Controls reuse the existing tokens: mono labels, teal action colour,
+   the same small uniform radius as panels and figures. */
+.link-list {
+  padding-left: 1.3em;
+}
+
+.contact-form {
+  max-width: var(--measure-narrow);
+  margin: var(--space-3) 0;
+}
+.contact-form .field,
+.contact-form .form-row {
+  margin-bottom: var(--space-2);
+}
+/* Netlify honeypot: must stay in the DOM but be invisible to humans */
+.hidden-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.contact-form label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.35em;
+}
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.6em 0.75em;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+}
+.contact-form textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+.contact-form button {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  padding: 0.65em 1.4em;
+  color: #fff;
+  background: var(--ai);
+  border: 1px solid var(--ai);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #18585f;
+}
+.contact-form .form-note {
+  margin-top: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+}
+
+/* ---- 12c. Key-point list (reflection page) ---------------------------------
+   The opening <ul> under "Reflections". These are the author's own
+   conclusions, so they take the human (clay) accent: larger serif text in
+   the same size as the lede, a bold lead-in per point, mono numerals in the
+   01, 02 style of the contents list, and hairline rules between points.
+   Matches the first list directly after a page <h1> inside <main>, or any
+   list given class="key-points". Works on <ul> or <ol>. */
+main > h1 + ul,
+main > h1 + ol,
+.key-points {
+  list-style: none;
+  padding-left: 0;
+  margin: var(--space-3) 0;
+  counter-reset: keypoint;
+  border-top: 1px solid var(--line);
+  font-family: var(--font-body);
+  font-size: var(--step-1);
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+main > h1 + ul > li,
+main > h1 + ol > li,
+.key-points > li {
+  counter-increment: keypoint;
+  position: relative;
+  margin: 0;
+  padding: 0.9em 0 0.9em 3em;
+  border-bottom: 1px solid var(--line);
+}
+main > h1 + ul > li::before,
+main > h1 + ol > li::before,
+.key-points > li::before {
+  content: counter(keypoint, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 1.35em;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  line-height: 1;
+  color: var(--human);
+}
+main > h1 + ul > li strong,
+main > h1 + ol > li strong,
+.key-points > li strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
 /* ---- 13. Footer ------------------------------------------------------------- */
 footer {
   max-width: var(--measure);
@@ -559,7 +685,6 @@ footer {
     scroll-behavior: auto !important;
   }
 }
-
 @media print {
   body {
     background: #fff;
@@ -567,4 +692,10 @@ footer {
   .report-nav {
     display: none;
   }
+}
+
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
