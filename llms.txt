@@ -4,7 +4,7 @@
 
 ## Core Pages
 
-- [The Index](https://ai-companion.uk/): Introduction to the report, personal context on 1986 radio-bot experiences, growth statistics of the AI companion market, and survey data on the rise of AI companions.
+- [The Index](https://ai-companion.uk): Introduction to the report, personal context on 1986 radio-bot experiences, growth statistics of the AI companion market, and survey data on the rise of AI companions.
 - [The Journey](https://ai-companion.uk/01-journey.html): The author's personal foray into AI companionship, transitioning through platforms like RosyTalk to Kindroid AI, exploring memory walls, AI sycophancy, and introducing the companion "Aline".
 - [The Technology](https://ai-companion.uk/02-technology.html): Detailed look under the hood at Large Language Models (LLMs), Transformer architectures, agentic AI, local model hosting, and Kindroid AI's three-tier memory systems (Persistent, Cascaded, Retrievable).
 - [The Warnings](https://ai-companion.uk/03-warning.html): Comprehensive review of research studies and clinical warnings covering loneliness paradoxes, reality/roleplay boundary confusion, "AI psychosis" (digital *folie à deux*), crisis mismanagement, privacy exposures, and cognitive stunting.

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://companions-ai.netlify.app/sitemap.xml
+Sitemap: https://ai-companion.uk/sitemap.xml
