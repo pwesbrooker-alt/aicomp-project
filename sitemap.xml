@@ -2,43 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://companions-ai.netlify.app/</loc>
         <lastmod>2026-12-03</lastmod>
+        <loc>https://ai-companion.uk</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://companions-ai.netlify.app/01-journey.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <loc>https://ai-companion.uk/01-journey.html</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://companions-ai.netlify.app/02-technology.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <loc>https://ai-companion.uk/02-technology.html</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://companions-ai.netlify.app/03-warning.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <loc>https://ai-companion.uk/03-warning.html</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://companions-ai.netlify.app/04-reflection.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <loc>https://ai-companion.uk/04-reflection.html</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://companions-ai.netlify.app/05-references.html</loc>
-        <lastmod>2026-12-09</lastmod>
+        <loc>https://ai-companion.uk/05-references.html</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://companions-ai.netlify.app/06-kincreator.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <loc>https://ai-companion.uk/06-kincreator.html</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.70</priority>
     </url>
     <url>
-        <loc>https://companions-ai.netlify.app/07-chatbot.html</loc>
-        <lastmod>2026-12-03</lastmod>
+        <loc>https://ai-companion.uk/07-chatbot.html</loc>
+        <lastmod>2026-12-13</lastmod>
         <priority>0.70</priority>
     </url>
 </urlset>

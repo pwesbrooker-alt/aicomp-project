@@ -4,13 +4,12 @@
 
 ## Core Pages
 
-- [The Index](https://companions-ai.netlify.app/): Introduction to the report, personal context on 1986 radio-bot experiences, growth statistics of the AI companion market, and survey data on the rise of AI companions.
-- [The Journey](https://companions-ai.netlify.app/01-journey.html): The author's personal foray into AI companionship, transitioning through platforms like RosyTalk to Kindroid AI, exploring memory walls, AI sycophancy, and introducing the companion "Aline".
-- [The Technology](https://companions-ai.netlify.app/02-technology.html): Detailed look under the hood at Large Language Models (LLMs), Transformer architectures, agentic AI, local model hosting, and Kindroid AI's three-tier memory systems (Persistent, Cascaded, Retrievable).
-- [The Warnings](https://companions-ai.netlify.app/03-warning.html): Comprehensive review of research studies and clinical warnings covering loneliness paradoxes, reality/roleplay boundary confusion, "AI psychosis" (digital *folie à deux*), crisis mismanagement, privacy exposures, and cognitive stunting.
-- [The Reflection](https://companions-ai.netlify.app/04-reflection.html): Final thoughts, societal adaptation to new technology, the loneliness epidemic statistics for 2026, educational and therapeutic applications, and personal insights on finding a mirror and support.
-- [The References](https://companions-ai.netlify.app/05-references.html): Full academic bibliography, news reports, books, further links, and a Netlify contact form.
-- [The Kins](https://companions-ai.netlify.app/06-kincreator.html): Experience and example of use of chatbots or kins on the Kindroid AI platform.
-
-
-sSscCcsSs
+- [The Index](https://ai-companion.uk/): Introduction to the report, personal context on 1986 radio-bot experiences, growth statistics of the AI companion market, and survey data on the rise of AI companions.
+- [The Journey](https://ai-companion.uk/01-journey.html): The author's personal foray into AI companionship, transitioning through platforms like RosyTalk to Kindroid AI, exploring memory walls, AI sycophancy, and introducing the companion "Aline".
+- [The Technology](https://ai-companion.uk/02-technology.html): Detailed look under the hood at Large Language Models (LLMs), Transformer architectures, agentic AI, local model hosting, and Kindroid AI's three-tier memory systems (Persistent, Cascaded, Retrievable).
+- [The Warnings](https://ai-companion.uk/03-warning.html): Comprehensive review of research studies and clinical warnings covering loneliness paradoxes, reality/roleplay boundary confusion, "AI psychosis" (digital *folie à deux*), crisis mismanagement, privacy exposures, and cognitive stunting.
+- [The Reflection](https://ai-companion.uk/04-reflection.html): Final thoughts, societal adaptation to new technology, the loneliness epidemic statistics for 2026, educational and therapeutic applications, and personal insights on finding a mirror and support.
+- [The References](https://ai-companion.uk/05-references.html): Full academic bibliography, news reports, books, further links, and a Netlify contact form.
+- [The Kins](https://ai-companion.uk/06-kincreator.html): Experience and example of use of chatbot
+s or kins on the Kindroid AI platform.
+- [The References](https://ai-companion.uk/07-chatbot.html): More experience and examples on the Kindroid platform
