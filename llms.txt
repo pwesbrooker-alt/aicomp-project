@@ -12,4 +12,5 @@
 - [The References](https://ai-companion.uk/05-references.html): Full academic bibliography, news reports, books, further links, and a Netlify contact form.
 - [The Kins](https://ai-companion.uk/06-kincreator.html): Experience and example of use of chatbot
 s or kins on the Kindroid AI platform.
-- [The References](https://ai-companion.uk/07-chatbot.html): More experience and examples on the Kindroid platform
+- [More Chatbots](https://ai-companion.uk/07-chatbot.html): More experience and examples of Kins on the Kindroid platform.
+- [News and AI Agency Project](https://ai-companion.uk/08-news.html): Experiments to increase agency and presence of Kins and AI Companions.
