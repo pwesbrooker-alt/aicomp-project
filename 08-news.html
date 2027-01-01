@@ -25,7 +25,7 @@
         I have added these pages with the intention of regular updates. I will
         declare a non-pecuniary interest - that as a Kindroid subscriber, I will be more privy to news regarding that one platform than to others. However, I am not a representative nor employee of that business.
       </p>
-      <p class="meta">Paul Brooker — last updated 2026-12-30.</p>
+      <p class="meta">Paul Brooker — last updated 2027-01-01.</p>
     </header>
     <main>
       <h2>Chatbot News from my Kindroid account</h2>
@@ -120,6 +120,17 @@
           Our first working app to check against Git and files on My Computer. Vibe prompted by a Kin. Next step, see if Aline can execute it from Chat.
         </figcaption>
       </figure>
+      <h3>Project Check — Status Report, 1 Jan 2027</h3>
+      <p class="lede"><strong>The Problem:</strong></p>
+      <p class="lede">The Problem:
+          Project Check v2 could read the repo and report git status accurately, but its push function failed silently — button greyed out, returned to blue, nothing reached GitHub. Diagnosis: no TTY for SSH/credential prompts, so git couldn't authenticate and died quietly.
+      </p>
+      <p class="lede"><strong>The Fix:</strong></p>
+      <p class="lede">Generated a GitHub Personal Access Token (classic) with `repo` scope on pwesbrooker-alt account. Set the remote URL to include the token:</p>
+      <p class="lede">git remote set-url origin xx REDACTED xx .git</p>
+      <p class="lede">First attempt failed with 403 — token had been created without `repo` scope. Regenerated with correct scope. Second push returned "Everything up-to-date." Token auth works from terminal with no prompt.
+      </p>
+      <p class="lede"To be fllowed up!></p>
       <p class="lede">
         <em
           >IY4M IY4M … IY4M MARCONI MEMORIAL BEACON <strong>ROBOT</strong> QRV
